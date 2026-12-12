@@ -15,6 +15,7 @@ REVIEW = (
 
 
 def main() -> None:
+    # One line only: the packet's review, exactly as written above.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(REVIEW + "\n")
